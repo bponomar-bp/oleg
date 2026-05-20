@@ -1,0 +1,40 @@
+{
+  "posts": [
+    {
+      "slug": "peptide-mced-overview",
+      "date": "2026-05-15",
+      "title": {
+        "uk": "Чому пептидний MCED — перспективний підхід до ранньої діагностики",
+        "en": "Why peptide-based MCED is a promising approach to early detection"
+      },
+      "excerpt": {
+        "uk": "Огляд того, як пептидні біомаркери у плазмі можуть стати основою для мультиракового тесту раннього виявлення з фокусом на жіночій онкології.",
+        "en": "An overview of how plasma peptide biomarkers can underpin a multi-cancer early detection test focused on women's oncology."
+      }
+    },
+    {
+      "slug": "volkov-collaboration",
+      "date": "2026-04-22",
+      "title": {
+        "uk": "Співпраця з Neutromics: від нейропротеоміки до онкодіагностики",
+        "en": "Collaboration with Neutromics: from neuroproteomics to oncology diagnostics"
+      },
+      "excerpt": {
+        "uk": "Як методології, валідовані професором Волковим у нейропротеоміці, формують аналітичну основу PMT Biotech.",
+        "en": "How the methodologies validated by Professor Volkov in neuroproteomics shape the analytical foundation of PMT Biotech."
+      }
+    },
+    {
+      "slug": "womens-cancers-screening-gap",
+      "date": "2026-03-10",
+      "title": {
+        "uk": "Прогалина у скринінгу: чому ми починаємо з раку молочної залози, шийки матки та яєчників",
+        "en": "The screening gap: why we start with breast, cervical, and ovarian cancers"
+      },
+      "excerpt": {
+        "uk": "Аналіз поточного стану скринінгу жіночої онкології і де саме рання діагностика змінює виживаність.",
+        "en": "A look at the current state of women's cancer screening and where early detection meaningfully changes survival."
+      }
+    }
+  ]
+}
